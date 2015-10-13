@@ -1,0 +1,1 @@
+Welcome to the Cinema4D-Open-Rigs wiki!
